@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EP03 - ทดสอบตัวละคร 6 เสียง</title>
+<style>
+* { box-sizing: border-box; }
+body {
+font-family: 'Sarabun', 'TH Sarabun PSK', sans-serif;
+max-width: 900px;
+margin: 0 auto;
+padding: 20px;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+min-height: 100vh;
+}
+header {
+background: rgba(255,255,255,0.95);
+padding: 25px;
+border-radius: 15px;
+margin-bottom: 20px;
+box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+text-align: center;
+}
+h1 { color: #667eea; margin: 0; font-size: 2rem; }
+p { color: #666; margin: 10px 0 0 0; font-size: 1.1rem; }
+.info-bar {
+background: linear-gradient(90deg, #667eea, #764ba2);
+color: white;
+padding: 15px;
+border-radius: 10px;
+margin: 15px 0;
+text-align: center;
+font-weight: bold;
+}
+.audio-section {
+background: rgba(255,255,255,0.95);
+padding: 20px;
+border-radius: 15px;
+margin-bottom: 15px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.audio-controls {
+display: flex;
+align-items: center;
+gap: 10px;
+margin-bottom: 10px;
+}
+.btn {
+padding: 10px 20px;
+background: #667eea;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+font-size: 1rem;
+transition: all 0.3s;
+}
+.btn:hover { background: #5568d3; transform: translateY(-2px); }
+.btn-outline { background: transparent; border: 2px solid #667eea; color: #667eea; }
+.btn-outline:hover { background: #667eea; color: white; }
+.btn-download { background: #28a745; }
+.btn-download:hover { background: #218838; }
+.voice-card {
+background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+padding: 15px;
+border-radius: 10px;
+margin: 10px 0;
+border-left: 5px solid #667eea;
+}
+.char-name { font-weight: bold; font-size: 1.2rem; color: #333; }
+.script { font-style: italic; color: #666; margin: 8px 0; padding: 8px; background: white; border-radius: 5px; }
+audio { width: 100%; margin: 10px 0; }
+.file-links {
+display: flex;
+gap: 10px;
+flex-wrap: wrap;
+margin-top: 10px;
+}
+.file-link {
+padding: 5px 10px;
+background: #667eea;
+color: white;
+text-decoration: none;
+border-radius: 5px;
+font-size: 0.9rem;
+}
+.file-link:hover { background: #5568d3; }
+footer {
+text-align: center;
+color: white;
+margin-top: 20px;
+font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🎙️ EP03 - ทดสอบตัวละคร 6 เสียง</h1>
+<p>ทดสอบเสียง Gemini TTS - 6 ตัว characters หลัก</p>
+<div class="info-bar">
+🎧 ความยาวรวม: 23.13 วินาที | 24 kHz Mono 16-bit | ระดับเสียงเฉลี่ย -18.0 dBFS
+</div>
+</header>
+
+<!-- ตัวเล่นเสียงทั้งหมด -->
+<div class="audio-section">
+<h3>🎧 ฟังต่อเนื่องทั้ง 6 เสียง</h3>
+<audio controls id="main-player">
+<source src="EP03_6voices.wav" type="audio/wav">
+เบราว์เซอร์ของคุณไม่รองรับตัวเล่นเสียง
+</audio>
+<div style="text-align: center; margin-top: 10px;">
+<button onclick="document.getElementById('main-player').play()" class="btn">▶ เล่น</button>
+<button onclick="document.getElementById('main-player').pause()" class="btn btn-outline">⏸ หยุด</button>
+</div>
+</div>
+
+<!-- ตัวละครแยก -->
+<div class="voice-card">
+<h3 class="char-name">1️⃣ อัคนี (Charon)</h3>
+<p class="script">"เรามาที่นี่มาทำไม"</p>
+<audio controls>
+<source src="D065.wav" type="audio/wav">
+</audio>
+<div class="file-links">
+<a href="D065.wav" download="D065.wav" class="file-link" title="ขนาด: 136,890 bytes">📥 ดาวน์โหลด</a>
+<a href="D065.wav" target="_blank" class="file-link" title="เปิดในเบราว์เซอร์">🌐 เปิดใหม่</a>
+</div>
+</div>
+
+<div class="voice-card">
+<h3 class="char-name">2️⃣ เอ็มออนิว (Orus)</h3>
+<p class="script">"คุณลืมไปหรือเปล่า"</p>
+<audio controls>
+<source src="D066.wav" type="audio/wav">
+</audio>
+<div class="file-links">
+<a href="D066.wav" download="D066.wav" class="file-link" title="ขนาด: 131,130 bytes">📥 ดาวน์โหลด</a>
+<a href="D066.wav" target="_blank" class="file-link" title="เปิดในเบราว์เซอร์">🌐 เปิดใหม่</a>
+</div>
+</div>
+
+<div class="voice-card">
+<h3 class="char-name">3️⃣ เพลง (Callirrhoe)</h3>
+<p class="script">"เห็นไหม สุดท้ายก็ทนไม่ไหว"</p>
+<audio controls>
+<source src="D002.wav" type="audio/wav">
+</audio>
+<div class="file-links">
+<a href="D002.wav" download="D002.wav" class="file-link" title="ขนาด: 200,250 bytes">📥 ดาวน์โหลด</a>
+<a href="D002.wav" target="_blank" class="file-link" title="เปิดในเบราว์เซอร์">🌐 เปิดใหม่</a>
+</div>
+</div>
+
+<div class="voice-card">
+<h3 class="char-name">4️⃣ ลลิน (Gacrux)</h3>
+<p class="script">"เราไม่วาดรูปเด็กยืนขอข้าวนะ"</p>
+<audio controls>
+<source src="D018.wav" type="audio/wav">
+</audio>
+<div class="file-links">
+<a href="D018.wav" download="D018.wav" class="file-link" title="ขนาด: 184,890 bytes">📥 ดาวน์โหลด</a>
+<a href="D018.wav" target="_blank" class="file-link" title="เปิดในเบราว์เซอร์">🌐 เปิดใหม่</a>
+</div>
+</div>
+
+<div class="voice-card">
+<h3 class="char-name">5️⃣ แว่นแก้ว (Zephyr)</h3>
+<p class="script">"เราเขียนคำว่าหิวก็มาเลยได้ไหม"</p>
+<audio controls>
+<source src="D021.wav" type="audio/wav">
+</audio>
+<div class="file-links">
+<a href="D021.wav" download="D021.wav" class="file-link" title="ขนาด: 167,610 bytes">📥 ดาวน์โหลด</a>
+<a href="D021.wav" target="_blank" class="file-link" title="เปิดในเบราว์เซอร์">🌐 เปิดใหม่</a>
+</div>
+</div>
+
+<div class="voice-card">
+<h3 class="char-name">6️⃣ ธาร (Algieba)</h3>
+<p class="script">"อย่าว่าเขาเลย เขาแค่หวงเพลง"</p>
+<audio controls>
+<source src="D038.wav" type="audio/wav">
+</audio>
+<div class="file-links">
+<a href="D038.wav" download="D038.wav" class="file-link" title="ขนาด: 131,130 bytes">📥 ดาวน์โหลด</a>
+<a href="D038.wav" target="_blank" class="file-link" title="เปิดในเบราว์เซอร์">🌐 เปิดใหม่</a>
+</div>
+</div>
+
+<footer>
+<p>🎙️ สร้างด้วย Gemini TTS - <script>document.write(new Date().toLocaleDateString('th-TH'))</script></p>
+</footer>
+</body>
+</html>
